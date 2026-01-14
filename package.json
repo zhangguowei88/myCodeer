@@ -1,0 +1,63 @@
+{
+  "name": "ai-agent-vscode",
+  "displayName": "ai-agent-vscode",
+  "description": "AI Agent for VSCode，集成 DeepSeek 模型，支持智能对话与自动写入代码。",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:ai-agent-vscode.helloWorld",
+    "onCommand:ai-agent-vscode.openChat"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ai-agent-vscode.helloWorld",
+        "title": "Hello World"
+      },
+      {
+        "command": "ai-agent-vscode.openChat",
+        "title": "AI Agent: 打开对话窗口"
+      }
+    ]
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "deepseek",
+    "chat",
+    "code",
+    "vscode"
+  ],
+  "author": "你的名字",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.107.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.48.1",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guowei17/ai-agent-vscode"
+  }
+}
